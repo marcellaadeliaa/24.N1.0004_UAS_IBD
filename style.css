@@ -1,0 +1,32 @@
+/* Tambahkan di bagian style jika perlu */
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .top-bar .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+    
+    .student-info {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+        padding-top: 15px;
+    }
+    
+    .icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+}
